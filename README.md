@@ -1,7 +1,13 @@
 # Doppleganger – Deep Learning Face Similarity
+---
 
-### Description  
+## Description
+
+Avant de commencer, assurez-vous d’avoir installé :
 En s’appuyant sur des datasets comme MovieLens ou Amazon Reviews, les étudiants implémenteront un modèle de filtrage collaboratif ou basé sur contenu pour fournir des suggestions personnalisées. Une interface web affichera les recommandations pour un utilisateur donné, recueillant ainsi un feedback potentiel. Une démonstration permettra d’illustrer l’expérience utilisateur en conditions réelles.
+  
+
+
 ---
 
 ## 📌 Prérequis
